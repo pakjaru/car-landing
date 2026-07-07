@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>car-landing</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="canvas"></canvas>
+      <div class="loader">
+        <div class="loader-text"></div>
+      </div>
+
+      <div class="overlay">
+        <nav>
+          <h2 class="brand">DODGE</h2>
+
+          <ul>
+            <li><a href="#">Models</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="hero">
+          <p class="tagline">Performance Redefined</p>
+          <h1 class="car-label">Dodge Charger SRT8</h1>
+          <p class="description">
+            Built for those who refuse to slow down while provide security.
+          </p>
+          <button class="cta">Explore Now</button>
+        </div>
+
+        <div class="indicators">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
